@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Compicuarto Cajicá — Inicio</title>
+		<link rel="stylesheet" href="css/styles.css" />
+	</head>
+	<body>
+		<div class="app-shell">
+			<!-- Header -->
+			<header class="header">
+				<a href="index.html" class="logo">compicuarto</a>
+				<nav class="header-nav">
+					<a href="busqueda.html" class="nav-link">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+							<circle cx="9" cy="7" r="4" />
+							<path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+							<path d="M16 3.13a4 4 0 0 1 0 7.75" />
+						</svg>
+						Descubre
+					</a>
+					<a href="descripcion.html" class="nav-link">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<path d="M12 5v14M5 12h14" />
+						</svg>
+						Publicar
+					</a>
+					<a href="perfil.html" class="btn-login">Login</a>
+				</nav>
+			</header>
+
+			<!-- ══ HERO (desktop only) ══════════════════════════════ -->
+			<section class="hero desktop-only">
+				<h1 class="hero-title">Encuentra tu <span>compicuarto</span> ideal</h1>
+				<p class="hero-sub">
+					La plataforma para millennials que buscan roomies en Cajicá y
+					alrededores
+				</p>
+				<div class="hero-search">
+					<div class="search-bar">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<circle cx="11" cy="11" r="8" />
+							<line x1="21" y1="21" x2="16.65" y2="16.65" />
+						</svg>
+						<input
+							type="text"
+							placeholder="Buscar barrio, zona o referencia en Cajicá…"
+						/>
+					</div>
+					<a href="busqueda.html" class="btn btn-teal">Buscar →</a>
+				</div>
+			</section>
+
+			<!-- ══ MOBILE LAYOUT ════════════════════════════════════ -->
+			<main class="page mobile-only">
+				<div class="search-wrap">
+					<a href="busqueda.html" class="search-bar" style="flex: 1">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<circle cx="11" cy="11" r="8" />
+							<line x1="21" y1="21" x2="16.65" y2="16.65" />
+						</svg>
+						<input type="text" placeholder="Buscar en Cajicá..." readonly />
+					</a>
+				</div>
+				<div class="filter-row">
+					<a href="busqueda.html" class="f-pill active">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<line x1="4" y1="6" x2="20" y2="6" />
+							<line x1="8" y1="12" x2="16" y2="12" />
+							<line x1="11" y1="18" x2="13" y2="18" />
+						</svg>
+						Filtros
+					</a>
+					<a href="busqueda.html" class="f-pill">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<circle cx="12" cy="12" r="10" />
+							<path d="M12 6v6l4 2" />
+						</svg>
+						Costos
+					</a>
+					<a href="busqueda.html" class="f-pill">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<rect x="3" y="4" width="18" height="18" rx="2" />
+							<line x1="16" y1="2" x2="16" y2="6" />
+							<line x1="8" y1="2" x2="8" y2="6" />
+							<line x1="3" y1="10" x2="21" y2="10" />
+						</svg>
+						Tiempo
+					</a>
+					<a href="busqueda.html" class="f-pill">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+							<circle cx="12" cy="10" r="3" />
+						</svg>
+						Ubicación
+					</a>
+				</div>
+				<h1 class="section-title">Disponible en Cajicá</h1>
+				<p class="section-sub">12 habitaciones encontradas</p>
+				<div class="grid-2">
+					<div class="card-wrap">
+						<a href="descripcion.html" class="card"
+							><img
+								class="card-img"
+								src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=300&fit=crop"
+								alt="Habitación de Lujo"
+							/>
+							<div class="card-body">
+								<div class="card-title">Habitación de Lujo</div>
+								<div class="card-location"># Cajicá · Centro</div>
+								<div class="card-price">$1.200.000 / mes</div>
+								<div class="card-amenities">
+									<span class="amenity-icon"
+										><svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke-width="2"
+											stroke-linecap="round"
+										>
+											<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+											<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+											<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+											<line x1="12" y1="20" x2="12.01" y2="20" /></svg
+										>Wifi</span
+									><span class="amenity-icon">9m²</span>
+								</div>
+							</div></a
+						><button class="fav-btn">
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke-width="2"
+								stroke-linecap="round"
+							>
+								<path
+									d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+								/>
+							</svg>
+						</button>
+					</div>
+					<div class="card-wrap">
+						<a href="descripcion.html" class="card"
+							><img
+								class="card-img"
+								src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop"
+								alt="Estudio Moderno"
+							/>
+							<div class="card-body">
+								<div class="card-title">Estudio Moderno</div>
+								<div class="card-location"># Cajicá · Norte</div>
+								<div class="card-price">$900.000 / mes</div>
+								<div class="card-amenities">
+									<span class="amenity-icon"
+										><svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke-width="2"
+											stroke-linecap="round"
+										>
+											<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+											<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+											<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+											<line x1="12" y1="20" x2="12.01" y2="20" /></svg
+										>Wifi</span
+									><span class="amenity-icon">12m²</span>
+								</div>
+							</div></a
+						><button class="fav-btn active">
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke-width="2"
+								stroke-linecap="round"
+							>
+								<path
+									d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+								/>
+							</svg>
+						</button>
+					</div>
+					<div class="card-wrap">
+						<a href="descripcion.html" class="card"
+							><img
+								class="card-img"
+								src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400&h=300&fit=crop"
+								alt="Cuarto Acogedor"
+							/>
+							<div class="card-body">
+								<div class="card-title">Cuarto Acogedor</div>
+								<div class="card-location"># Cajicá · Sur</div>
+								<div class="card-price">$650.000 / mes</div>
+								<div class="card-amenities">
+									<span class="amenity-icon"
+										><svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke-width="2"
+											stroke-linecap="round"
+										>
+											<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+											<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+											<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+											<line x1="12" y1="20" x2="12.01" y2="20" /></svg
+										>Wifi</span
+									><span class="amenity-icon">Pet</span>
+								</div>
+							</div></a
+						><button class="fav-btn">
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke-width="2"
+								stroke-linecap="round"
+							>
+								<path
+									d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+								/>
+							</svg>
+						</button>
+					</div>
+					<div class="card-wrap">
+						<a href="descripcion.html" class="card"
+							><img
+								class="card-img"
+								src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=400&h=300&fit=crop"
+								alt="Suite Privada"
+							/>
+							<div class="card-body">
+								<div class="card-title">Suite Privada</div>
+								<div class="card-location"># Cajicá · Reservado</div>
+								<div class="card-price">$1.500.000 / mes</div>
+								<div class="card-amenities">
+									<span class="amenity-icon"
+										><svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke-width="2"
+											stroke-linecap="round"
+										>
+											<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+											<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+											<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+											<line x1="12" y1="20" x2="12.01" y2="20" /></svg
+										>Wifi</span
+									><span class="amenity-icon">14m²</span>
+								</div>
+							</div></a
+						><button class="fav-btn">
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke-width="2"
+								stroke-linecap="round"
+							>
+								<path
+									d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+								/>
+							</svg>
+						</button>
+					</div>
+				</div>
+				<a href="descripcion.html" class="btn btn-pink btn-full">
+					<svg
+						width="18"
+						height="18"
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="white"
+						stroke-width="2"
+						stroke-linecap="round"
+					>
+						<path d="M12 5v14M5 12h14" />
+					</svg>
+					Publicar mi cuarto
+				</a>
+			</main>
+
+			<!-- ══ DESKTOP LAYOUT ════════════════════════════════════ -->
+			<div class="desktop-body desktop-only">
+				<!-- Sidebar filtros -->
+				<!-- Main content -->
+				<div class="desktop-main">
+					<div
+						style="
+							display: flex;
+							justify-content: space-between;
+							align-items: center;
+							margin-bottom: 20px;
+							flex-wrap: wrap;
+							gap: 12px;
+						"
+					>
+						<div>
+							<h1 class="section-title">Disponible en Cajicá</h1>
+							<p class="section-sub">12 habitaciones encontradas</p>
+						</div>
+						<div style="display: flex; gap: 8px">
+							<a href="busqueda.html" class="f-pill"
+								><svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke-width="2"
+									stroke-linecap="round"
+									style="width: 14px; height: 14px; stroke: currentColor"
+								>
+									<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+									<circle cx="12" cy="10" r="3" /></svg
+								>Todos los barrios</a
+							>
+							<a href="busqueda.html" class="f-pill active">Más recientes</a>
+							<a href="busqueda.html" class="f-pill">Menor precio</a>
+						</div>
+					</div>
+
+					<div class="grid-4" style="margin-bottom: 32px">
+						<!-- Card 1 -->
+						<div class="card-wrap">
+							<a href="descripcion.html" class="card"
+								><img
+									class="card-img"
+									src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=300&fit=crop"
+									alt="Habitación de Lujo"
+								/>
+								<div class="card-body">
+									<div class="card-title">Habitación de Lujo</div>
+									<div class="card-location"># Cajicá · Centro</div>
+									<div class="card-price">$1.200.000/mes</div>
+									<div class="card-amenities">
+										<span class="amenity-icon"
+											><svg
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke-width="2"
+												stroke-linecap="round"
+											>
+												<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+												<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+												<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+												<line x1="12" y1="20" x2="12.01" y2="20" /></svg
+											>Wifi</span
+										><span class="amenity-icon">9m²</span
+										><span
+											class="badge badge-teal"
+											style="font-size: 10px; padding: 2px 6px"
+											>✓</span
+										>
+									</div>
+								</div></a
+							><button class="fav-btn">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke-width="2"
+									stroke-linecap="round"
+								>
+									<path
+										d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+									/>
+								</svg>
+							</button>
+						</div>
+						<!-- Card 2 -->
+						<div class="card-wrap">
+							<a href="descripcion.html" class="card"
+								><img
+									class="card-img"
+									src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop"
+									alt="Estudio Moderno"
+								/>
+								<div class="card-body">
+									<div class="card-title">Estudio Moderno</div>
+									<div class="card-location"># Cajicá · Norte</div>
+									<div class="card-price">$900.000/mes</div>
+									<div class="card-amenities">
+										<span class="amenity-icon"
+											><svg
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke-width="2"
+												stroke-linecap="round"
+											>
+												<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+												<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+												<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+												<line x1="12" y1="20" x2="12.01" y2="20" /></svg
+											>Wifi</span
+										><span class="amenity-icon">12m²</span>
+									</div>
+								</div></a
+							><button class="fav-btn active">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke-width="2"
+									stroke-linecap="round"
+								>
+									<path
+										d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+									/>
+								</svg>
+							</button>
+						</div>
+						<!-- Card 3 -->
+						<div class="card-wrap">
+							<a href="descripcion.html" class="card"
+								><img
+									class="card-img"
+									src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400&h=300&fit=crop"
+									alt="Cuarto Acogedor"
+								/>
+								<div class="card-body">
+									<div class="card-title">Cuarto Acogedor</div>
+									<div class="card-location"># Cajicá · Sur</div>
+									<div class="card-price">$650.000/mes</div>
+									<div class="card-amenities">
+										<span class="amenity-icon"
+											><svg
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke-width="2"
+												stroke-linecap="round"
+											>
+												<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+												<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+												<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+												<line x1="12" y1="20" x2="12.01" y2="20" /></svg
+											>Wifi</span
+										><span class="amenity-icon">Pet</span>
+									</div>
+								</div></a
+							><button class="fav-btn">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke-width="2"
+									stroke-linecap="round"
+								>
+									<path
+										d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+									/>
+								</svg>
+							</button>
+						</div>
+						<!-- Card 4 -->
+						<div class="card-wrap">
+							<a href="descripcion.html" class="card"
+								><img
+									class="card-img"
+									src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=400&h=300&fit=crop"
+									alt="Suite Privada"
+								/>
+								<div class="card-body">
+									<div class="card-title">Suite Privada</div>
+									<div class="card-location"># Cajicá · Reservado</div>
+									<div class="card-price">$1.500.000/mes</div>
+									<div class="card-amenities">
+										<span class="amenity-icon"
+											><svg
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke-width="2"
+												stroke-linecap="round"
+											>
+												<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+												<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+												<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+												<line x1="12" y1="20" x2="12.01" y2="20" /></svg
+											>Wifi</span
+										><span class="amenity-icon">14m²</span>
+									</div>
+								</div></a
+							><button class="fav-btn">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke-width="2"
+									stroke-linecap="round"
+								>
+									<path
+										d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+									/>
+								</svg>
+							</button>
+						</div>
+						<!-- Card 5 -->
+						<div class="card-wrap">
+							<a href="descripcion.html" class="card"
+								><img
+									class="card-img"
+									src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=400&h=300&fit=crop"
+									alt="Apartaestudio Luminoso"
+								/>
+								<div class="card-body">
+									<div class="card-title">Apartaestudio Luminoso</div>
+									<div class="card-location"># Cajicá · Parque</div>
+									<div class="card-price">$1.100.000/mes</div>
+									<div class="card-amenities">
+										<span class="amenity-icon"
+											><svg
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke-width="2"
+												stroke-linecap="round"
+											>
+												<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+												<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+												<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+												<line x1="12" y1="20" x2="12.01" y2="20" /></svg
+											>Wifi</span
+										><span class="amenity-icon">11m²</span>
+									</div>
+								</div></a
+							><button class="fav-btn">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke-width="2"
+									stroke-linecap="round"
+								>
+									<path
+										d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+									/>
+								</svg>
+							</button>
+						</div>
+						<!-- Card 6 -->
+						<div class="card-wrap">
+							<a href="descripcion.html" class="card"
+								><img
+									class="card-img"
+									src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=400&h=300&fit=crop"
+									alt="Cuarto con Vista"
+								/>
+								<div class="card-body">
+									<div class="card-title">Cuarto con Vista</div>
+									<div class="card-location"># Cajicá · Alto</div>
+									<div class="card-price">$780.000/mes</div>
+									<div class="card-amenities">
+										<span class="amenity-icon"
+											><svg
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke-width="2"
+												stroke-linecap="round"
+											>
+												<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+												<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+												<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+												<line x1="12" y1="20" x2="12.01" y2="20" /></svg
+											>Wifi</span
+										><span class="amenity-icon">Baño</span>
+									</div>
+								</div></a
+							><button class="fav-btn">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke-width="2"
+									stroke-linecap="round"
+								>
+									<path
+										d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+									/>
+								</svg>
+							</button>
+						</div>
+						<!-- Card 7 -->
+						<div class="card-wrap">
+							<a href="descripcion.html" class="card"
+								><img
+									class="card-img"
+									src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=400&h=300&fit=crop"
+									alt="Habitación Zen"
+								/>
+								<div class="card-body">
+									<div class="card-title">Habitación Zen</div>
+									<div class="card-location"># Cajicá · Occidente</div>
+									<div class="card-price">$850.000/mes</div>
+									<div class="card-amenities">
+										<span class="amenity-icon"
+											><svg
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke-width="2"
+												stroke-linecap="round"
+											>
+												<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+												<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+												<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+												<line x1="12" y1="20" x2="12.01" y2="20" /></svg
+											>Wifi</span
+										><span class="amenity-icon">Pet</span>
+									</div>
+								</div></a
+							><button class="fav-btn active">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke-width="2"
+									stroke-linecap="round"
+								>
+									<path
+										d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+									/>
+								</svg>
+							</button>
+						</div>
+						<!-- Card 8 -->
+						<div class="card-wrap">
+							<a href="descripcion.html" class="card"
+								><img
+									class="card-img"
+									src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=400&h=300&fit=crop"
+									alt="Cuarto Compartido"
+								/>
+								<div class="card-body">
+									<div class="card-title">Cuarto Compartido</div>
+									<div class="card-location"># Cajicá · Centro</div>
+									<div class="card-price">$450.000/mes</div>
+									<div class="card-amenities">
+										<span class="amenity-icon"
+											><svg
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke-width="2"
+												stroke-linecap="round"
+											>
+												<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+												<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+												<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+												<line x1="12" y1="20" x2="12.01" y2="20" /></svg
+											>Wifi</span
+										><span class="amenity-icon">Servicios</span>
+									</div>
+								</div></a
+							><button class="fav-btn">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke-width="2"
+									stroke-linecap="round"
+								>
+									<path
+										d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+									/>
+								</svg>
+							</button>
+						</div>
+					</div>
+
+					<div style="text-align: center">
+						<a
+							href="busqueda.html"
+							class="btn btn-outline btn-pill"
+							style="min-width: 200px"
+							>Ver más habitaciones</a
+						>
+					</div>
+				</div>
+			</div>
+			<!-- /desktop-body -->
+
+			<!-- Footer -->
+			<footer class="footer">
+				<a href="index.html" class="footer-logo">compicuarto</a>
+				<nav class="footer-nav">
+					<a href="index.html" class="footer-link">Inicio</a>
+					<a href="busqueda.html" class="footer-link">Descubre</a>
+					<a href="descripcion.html" class="footer-link">Publicar</a>
+					<a href="perfil.html" class="footer-link">Mi perfil</a>
+					<a href="chat.html" class="footer-link">Chat</a>
+				</nav>
+				<p class="footer-copy">© 2026 compicuarto · Cajicá, Colombia</p>
+			</footer>
+		</div>
+	</body>
+</html>
